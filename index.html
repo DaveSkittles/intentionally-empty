@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="David Skiles — AI Solutions Architect specializing in production agentic AI, multi-agent systems, and enterprise cloud & MLOps." />
+  <meta name="author" content="David Skiles" />
+  <title>David Skiles | AI Solutions Architect</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Preconnect for perf on the Google Fonts load -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION — Sticky top bar that shows/hides on scroll
+       ============================================================ -->
+  <nav id="main-nav" class="nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">DS<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#highlights" class="nav-link">Highlights</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta">Let's Talk</a></li>
+      </ul>
+      <!-- Mobile hamburger button -->
+      <button class="nav-hamburger" id="hamburger-btn" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO — The big first impression, with animated particle canvas
+       ============================================================ -->
+  <section id="hero" class="hero">
+    <!-- The particle canvas lives behind everything in the hero -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">David Skiles</h1>
+      <div class="hero-title-wrapper">
+        <span class="hero-title-label">I build</span>
+        <span class="hero-typed-text" id="typed-output"></span>
+        <span class="hero-cursor" id="typing-cursor">|</span>
+      </div>
+      <p class="hero-tagline">
+        AI Solutions Architect turning complex business problems into
+        production-grade agentic AI systems that actually ship.
+      </p>
+      <div class="hero-ctas">
+        <a href="#experience" class="btn btn--primary">See My Work</a>
+        <a href="#contact" class="btn btn--outline">Get in Touch</a>
+      </div>
+      <!-- Quick proof numbers — the stuff that makes people lean in -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="80" data-suffix="M+">0</span>
+          <span class="stat-label">Records Processed</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="6" data-suffix="x">0</span>
+          <span class="stat-label">Efficiency Gains</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="15" data-suffix="+">0</span>
+          <span class="stat-label">Team Members Led</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="30" data-suffix="%+">0</span>
+          <span class="stat-label">Accuracy Improvement</span>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll-down indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT — Who David is, at a glance
+       ============================================================ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-decoration" aria-hidden="true">01.</span>
+        About Me
+      </h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm an AI Solutions Architect and technology executive who lives at
+            the intersection of <strong>cutting-edge AI research</strong> and
+            <strong>production engineering</strong>. As CIO at ERISA Recovery, I
+            lead teams of 12–15 across data science, AI engineering, DevOps, and
+            BI — owning end-to-end delivery of multi-agent architectures in a
+            regulated healthcare environment.
+          </p>
+          <p>
+            My path here wasn't linear. I started in biochemistry, pivoted
+            through computational biology at Purdue, and found my calling
+            building AI systems that solve real problems at scale. That
+            scientific rigor — hypothesis-driven thinking, reproducible
+            workflows, and a refusal to hand-wave — is the backbone of
+            everything I build.
+          </p>
+          <p>
+            I don't just prototype. I <em>ship</em>. My systems handle 80M+
+            records in production, maintain HIPAA compliance, and deliver
+            measurable ROI that I present directly to executive leadership and
+            clients.
+          </p>
+        </div>
+        <div class="about-snapshot">
+          <!-- Quick-facts card -->
+          <div class="snapshot-card">
+            <div class="snapshot-row">
+              <span class="snapshot-key">Location</span>
+              <span class="snapshot-val">Dallas-Fort Worth, TX</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Current Role</span>
+              <span class="snapshot-val">Chief Information Officer</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Company</span>
+              <span class="snapshot-val">ERISA Recovery</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Focus</span>
+              <span class="snapshot-val">Agentic AI &amp; Multi-Agent Systems</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Education</span>
+              <span class="snapshot-val">B.S. Biochemistry, UNT</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Grad Work</span>
+              <span class="snapshot-val">Comp. Biology, Purdue</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE — Timeline of career milestones
+       ============================================================ -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-decoration" aria-hidden="true">02.</span>
+        Experience
+      </h2>
+
+      <div class="timeline">
+
+        <!-- Role 1: CIO -->
+        <div class="timeline-item" data-animate="fade-up">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Chief Information Officer</h3>
+                <p class="timeline-company">ERISA Recovery &middot; Dallas, TX</p>
+              </div>
+              <span class="timeline-date">Mar 2024 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>
+                Architected and deployed <strong>production multi-agent systems</strong>
+                using LangGraph and OpenAI Agents SDK with supervisor patterns,
+                tool-calling agents, RAG retrieval, and structured output
+                validation — improving analyst selection accuracy from 5% to 30%+.
+              </li>
+              <li>
+                Built and maintain <strong>custom MCP servers</strong> enabling
+                agentic tools to query databases, retrieve from vector stores,
+                and orchestrate multi-step reasoning workflows in production.
+              </li>
+              <li>
+                Designed <strong>PHI-secure RAG pipelines</strong> using Milvus,
+                pgvector, and Azure AI Search supporting retrieval across 13
+                years of historical claim outcomes for real-time decision support.
+              </li>
+              <li>
+                Established enterprise <strong>AI governance standards</strong>
+                including systematic prompt engineering with JSON/Pydantic
+                validation, Langfuse observability, and SOC II–compliant CI/CD
+                deployment pipelines.
+              </li>
+              <li>
+                Architected <strong>Azure-based data platform</strong> (Data
+                Factory, Azure SQL, Python, Docker on Linux) handling 60M+ row
+                monthly ETL loads and 80M+ record production tables.
+              </li>
+              <li>
+                Deployed <strong>local AI infrastructure</strong> (Ollama, vLLM)
+                for PHI-compliant workloads, ensuring HIPAA security while
+                enabling high-throughput model inference on sensitive data.
+              </li>
+              <li>
+                Developed prototype <strong>voice agent</strong> making
+                autonomous phone calls using Whisper ASR, fine-tuned TTS, and
+                real-time agentic reasoning via vLLM.
+              </li>
+              <li>
+                Serve as <strong>technical advisor</strong> to executive
+                leadership on AI strategy, roadmap, and tooling decisions.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Role 2: Data Scientist -->
+        <div class="timeline-item" data-animate="fade-up">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Data Scientist &amp; BI Analyst</h3>
+                <p class="timeline-company">ERISA Recovery &middot; Dallas, TX</p>
+              </div>
+              <span class="timeline-date">May 2023 – Apr 2024</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>
+                Built and deployed <strong>predictive models</strong>
+                (classification/regression) forecasting insurance claim outcomes
+                — now processing millions of claims in production.
+              </li>
+              <li>
+                Designed <strong>NLP pipelines</strong> processing 100–250 hours
+                of analyst phone calls daily — Whisper transcription, speaker
+                diarization, sentiment analysis, and automated coaching insights.
+              </li>
+              <li>
+                Created <strong>revenue forecasting models</strong> (XGBoost,
+                PyTorch) consumed by CFO for budgeting, headcount planning, and
+                strategic decision-making.
+              </li>
+              <li>
+                Developed semantic data models and <strong>executive
+                dashboards</strong> (Power BI, Tableau) — automated reporting
+                pipelines reducing analyst effort by 6x.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Role 3: Grad Researcher -->
+        <div class="timeline-item" data-animate="fade-up">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Graduate Researcher — Computational Biology</h3>
+                <p class="timeline-company">Purdue University &middot; West Lafayette, IN</p>
+              </div>
+              <span class="timeline-date">Aug 2022 – May 2023</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>
+                Applied PyTorch and scikit-learn to high-dimensional biological
+                datasets, including <strong>deep learning classification</strong>
+                for drug-induced liver injury prediction using manifold embedding
+                of quantum chemical descriptors.
+              </li>
+              <li>
+                Built <strong>data engineering pipelines</strong> for lipidomics
+                and metabolomics analysis with emphasis on reproducible workflows.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Role 4: Analytical Chemist -->
+        <div class="timeline-item" data-animate="fade-up">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Analytical Chemist</h3>
+                <p class="timeline-company">Adaptive3D Technologies &middot; Plano, TX</p>
+              </div>
+              <span class="timeline-date">Aug 2021 – Aug 2022</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>
+                Built <strong>Python-based automation tools</strong> that doubled
+                data processing speed and improved experimental consistency.
+              </li>
+              <li>
+                Applied statistical reasoning to experimental design, product
+                stability modeling, and performance evaluation.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div><!-- /timeline -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS — Interactive skill constellation
+       ============================================================ -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-decoration" aria-hidden="true">03.</span>
+        Technical Arsenal
+      </h2>
+
+      <div class="skills-grid">
+
+        <!-- Skill Category: AI Architecture -->
+        <div class="skill-category" data-animate="fade-up">
+          <div class="skill-category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="skill-category-title">AI Architecture &amp; Engineering</h3>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--hero">Multi-Agent Systems</span>
+            <span class="skill-tag">LangGraph</span>
+            <span class="skill-tag">OpenAI Agents SDK</span>
+            <span class="skill-tag skill-tag--hero">RAG Pipelines</span>
+            <span class="skill-tag">Milvus</span>
+            <span class="skill-tag">pgvector</span>
+            <span class="skill-tag">Azure AI Search</span>
+            <span class="skill-tag">LLM Integration</span>
+            <span class="skill-tag">OpenAI</span>
+            <span class="skill-tag">Anthropic Claude</span>
+            <span class="skill-tag">Gemini</span>
+            <span class="skill-tag">Ollama / vLLM</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">Fine-Tuning (LoRA/QLoRA)</span>
+          </div>
+        </div>
+
+        <!-- Skill Category: Cloud & Infra -->
+        <div class="skill-category" data-animate="fade-up">
+          <div class="skill-category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/></svg>
+          </div>
+          <h3 class="skill-category-title">Cloud &amp; Infrastructure</h3>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--hero">Azure AI Foundry</span>
+            <span class="skill-tag">Azure SQL</span>
+            <span class="skill-tag">Data Factory</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">CI/CD Pipelines</span>
+            <span class="skill-tag">SOC II Compliance</span>
+            <span class="skill-tag">Langfuse Observability</span>
+          </div>
+        </div>
+
+        <!-- Skill Category: MLOps -->
+        <div class="skill-category" data-animate="fade-up">
+          <div class="skill-category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+          </div>
+          <h3 class="skill-category-title">MLOps &amp; Production Systems</h3>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--hero">Model Versioning &amp; Monitoring</span>
+            <span class="skill-tag">Automated Testing</span>
+            <span class="skill-tag">Deployment Pipelines</span>
+            <span class="skill-tag">Guardrails &amp; Responsible AI</span>
+            <span class="skill-tag">HIPAA / PHI Security</span>
+          </div>
+        </div>
+
+        <!-- Skill Category: Development -->
+        <div class="skill-category" data-animate="fade-up">
+          <div class="skill-category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-category-title">Development</h3>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--hero">Python</span>
+            <span class="skill-tag skill-tag--hero">SQL</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">scikit-learn</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">Tableau</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">MCP Servers</span>
+            <span class="skill-tag">Pydantic Validation</span>
+          </div>
+        </div>
+
+        <!-- Skill Category: Leadership -->
+        <div class="skill-category" data-animate="fade-up">
+          <div class="skill-category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 class="skill-category-title">Leadership &amp; Strategy</h3>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--hero">AI Roadmap &amp; Governance</span>
+            <span class="skill-tag">Cross-Functional Partnership</span>
+            <span class="skill-tag">Executive Advisory</span>
+            <span class="skill-tag">Team Building &amp; Mentorship</span>
+            <span class="skill-tag">Vendor Evaluation</span>
+            <span class="skill-tag">ROI Measurement</span>
+          </div>
+        </div>
+
+      </div><!-- /skills-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HIGHLIGHTS — The "mic-drop" accomplishments
+       ============================================================ -->
+  <section id="highlights" class="section highlights">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-decoration" aria-hidden="true">04.</span>
+        Key Highlights
+      </h2>
+
+      <div class="highlights-grid">
+
+        <div class="highlight-card" data-animate="fade-up">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3 class="highlight-title">Production Multi-Agent Systems</h3>
+          <p class="highlight-desc">
+            Designed and deployed supervisor-pattern multi-agent architectures
+            with LangGraph and OpenAI Agents SDK — tool-calling agents, RAG
+            retrieval, and Pydantic-validated structured outputs running in
+            production daily.
+          </p>
+        </div>
+
+        <div class="highlight-card" data-animate="fade-up">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="highlight-title">80M+ Record Data Platform</h3>
+          <p class="highlight-desc">
+            Architected an Azure-based data platform handling 60M+ row monthly
+            ETL loads across production tables exceeding 80M records — built on
+            Data Factory, Azure SQL, Python, and Docker on Linux.
+          </p>
+        </div>
+
+        <div class="highlight-card" data-animate="fade-up">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="highlight-title">HIPAA-Secure AI Infrastructure</h3>
+          <p class="highlight-desc">
+            Deployed local AI infrastructure (Ollama, vLLM) for PHI-compliant
+            workloads with SOC II–compliant CI/CD pipelines, Langfuse
+            observability, and enterprise governance standards.
+          </p>
+        </div>
+
+        <div class="highlight-card" data-animate="fade-up">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+          </div>
+          <h3 class="highlight-title">Autonomous Voice Agent</h3>
+          <p class="highlight-desc">
+            Built a prototype voice agent making autonomous phone calls using
+            Whisper ASR, fine-tuned TTS, and real-time agentic reasoning via
+            vLLM — demonstrating novel AI-driven automation capabilities.
+          </p>
+        </div>
+
+        <div class="highlight-card" data-animate="fade-up">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="highlight-title">NLP at Scale</h3>
+          <p class="highlight-desc">
+            Designed NLP pipelines processing 100–250 hours of analyst calls
+            daily — Whisper transcription, speaker diarization, sentiment
+            analysis, and automated coaching insights for workforce optimization.
+          </p>
+        </div>
+
+        <div class="highlight-card" data-animate="fade-up">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3 class="highlight-title">Custom MCP Servers</h3>
+          <p class="highlight-desc">
+            Built and maintain custom MCP servers enabling agentic tools to
+            query databases, retrieve from vector stores, and orchestrate
+            multi-step reasoning workflows in production environments.
+          </p>
+        </div>
+
+      </div><!-- /highlights-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION — Academic background
+       ============================================================ -->
+  <section id="education" class="section education">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-decoration" aria-hidden="true">05.</span>
+        Education &amp; Credentials
+      </h2>
+
+      <div class="education-grid">
+        <div class="edu-card" data-animate="fade-up">
+          <div class="edu-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+          </div>
+          <h3 class="edu-degree">B.S. Biochemistry</h3>
+          <p class="edu-school">University of North Texas</p>
+          <span class="edu-date">2017 – 2021</span>
+        </div>
+
+        <div class="edu-card" data-animate="fade-up">
+          <div class="edu-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+          </div>
+          <h3 class="edu-degree">Doctoral Rotation — Computational Biology</h3>
+          <p class="edu-school">Purdue University</p>
+          <span class="edu-date">2022 – 2023</span>
+        </div>
+
+        <div class="edu-card" data-animate="fade-up">
+          <div class="edu-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3 class="edu-degree">Salesforce Certified Associate</h3>
+          <p class="edu-school">Salesforce</p>
+          <span class="edu-date">Certified</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT — Let's build something together
+       ============================================================ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-decoration" aria-hidden="true">06.</span>
+        Get in Touch
+      </h2>
+      <div class="contact-content">
+        <p class="contact-lead">
+          I'm always open to discussing new opportunities, AI strategy,
+          or interesting problems worth solving. Whether you're looking for a
+          technical leader to architect your AI systems or want to chat about
+          multi-agent architectures — let's connect.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:daveskiles@outlook.com" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>daveskiles@outlook.com</span>
+          </a>
+          <a href="https://linkedin.com/in/daveskiles" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span>linkedin.com/in/daveskiles</span>
+          </a>
+          <a href="https://github.com/DaveSkittles" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            <span>github.com/DaveSkittles</span>
+          </a>
+        </div>
+        <a href="mailto:daveskiles@outlook.com" class="btn btn--primary btn--large">Say Hello</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        Designed &amp; built by David Skiles &middot; &copy; <span id="current-year"></span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
